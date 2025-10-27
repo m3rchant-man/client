@@ -15,7 +15,7 @@
 
 To start working on this project you will need the godot editor.
 You can get the latest version from [https://godotengine.org/](https://godotengine.org/).
-At the moment we use godot 4.3 without C# support.
+At the moment we use godot 4.4 without C# support.
 
 In addition to that a gdextension is not part of the project.
 In order to run the game you either need to download the latest compiled version or compile the extension yourself.
